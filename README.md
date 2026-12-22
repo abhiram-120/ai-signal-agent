@@ -1,7 +1,8 @@
-Fuller Focus Signal Agent
+# Signal Agent
 
-During our call you described two problems that stuck with me : buying signals not being insightful enough,
-and nonprofit contact data being outdated. This agent was built around both.
+Ask in plain English which nonprofits are ready to buy, and get back a scored list with the reasons, contacts and a draft email for each. A run costs about $0.15.
+
+It combines tax filings, hiring news and web search, and it says so when the data is too weak to trust. I first built it as a prototype for Fuller Focus.
 
 Before reading anything else, open example_output/example_report.html in your browser to understand the output better
 
